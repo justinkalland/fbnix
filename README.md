@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This project is no longer maintained.
+
 # fbnix
 Agent library for scraping Facebook
 
